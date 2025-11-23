@@ -1,0 +1,42 @@
+{
+  "utt_0101": [
+    {
+      "start": 0,
+      "end": 24,
+      "label": "EMAIL",
+      "pii": true
+    },
+    {
+      "start": 27,
+      "end": 30,
+      "label": "EMAIL",
+      "pii": true
+    },
+    {
+      "start": 50,
+      "end": 53,
+      "label": "CREDIT_CARD",
+      "pii": true
+    },
+    {
+      "start": 59,
+      "end": 83,
+      "label": "CREDIT_CARD",
+      "pii": true
+    }
+  ],
+  "utt_0102": [
+    {
+      "start": 0,
+      "end": 28,
+      "label": "CREDIT_CARD",
+      "pii": true
+    },
+    {
+      "start": 67,
+      "end": 75,
+      "label": "CREDIT_CARD",
+      "pii": true
+    }
+  ]
+}
